@@ -1,0 +1,14 @@
+digraph G {
+"sts3215_03a_v1" -> "wheelcoupling"[label=" Broadcaster: default_authority\nAverage rate: 1000.297\nBuffer length: 3.368\nMost recent transform: 168.093\nOldest transform: 164.725\n"];
+"chassisass" -> "sts3215_03a_v1"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"sts3215_03a_v1_2" -> "wheelcoupling_2"[label=" Broadcaster: default_authority\nAverage rate: 1000.297\nBuffer length: 3.368\nMost recent transform: 168.093\nOldest transform: 164.725\n"];
+"chassisass" -> "sts3215_03a_v1_2"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"sts3215_03a_v1_3" -> "wheelcoupling_3"[label=" Broadcaster: default_authority\nAverage rate: 1000.297\nBuffer length: 3.368\nMost recent transform: 168.093\nOldest transform: 164.725\n"];
+"chassisass" -> "sts3215_03a_v1_3"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"chassisass" -> "camera_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"chassisass" -> "lidar_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1755298273.0364883"[ shape=plaintext ] ;
+}->"chassisass";
+}

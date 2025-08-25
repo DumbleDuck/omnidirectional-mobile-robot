@@ -1,0 +1,62 @@
+#Publishing velocity to Motor1
+- ros_topic_name: "/wheel1"
+  gz_topic_name: "/coupling1_servo1" 
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "gz.msgs.Double"
+  direction: ROS_TO_GZ
+
+#Publishing velocity to Motor2
+- ros_topic_name: "/wheel2"
+  gz_topic_name: "/coupling2_servo2" 
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "gz.msgs.Double"
+  direction: ROS_TO_GZ
+
+#Publishing velocity to Motor3
+- ros_topic_name: "/wheel3"
+  gz_topic_name: "/coupling3_servo3" 
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "gz.msgs.Double"
+  direction: ROS_TO_GZ
+
+#Takes teleop commands directly from Gazebo interface to calculate required joint velocities
+- ros_topic_name: "/cmd_vel"
+  gz_topic_name: "/cmd_vel" 
+  ros_type_name: "geometry_msgs/msg/TwistStamped"
+  gz_type_name: "gz.msgs.Twist"
+  direction: GZ_TO_ROS
+         
+#Absolute encoder readings for all joints to further calc robot transforms using /robotstatepublisher         
+- ros_topic_name: "/joint_states"
+  gz_topic_name: "/joint_states" 
+  ros_type_name: "sensor_msgs/msg/JointState"
+  gz_type_name: "gz.msgs.Model" 
+  direction: GZ_TO_ROS 
+
+#Ground truth odometry from Gazebo plugin to ROS
+- ros_topic_name: "/odom"
+  gz_topic_name: "/model/amr_robot/odometry" 
+  ros_type_name: "nav_msgs/msg/Odometry"
+  gz_type_name: "gz.msgs.Odometry" 
+  direction: GZ_TO_ROS 
+
+#Camera stream
+- ros_topic_name: "/camera"
+  gz_topic_name: "/camera" 
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image" 
+  direction: GZ_TO_ROS
+
+#Camera specifications 
+- ros_topic_name: "/camera_info"
+  gz_topic_name: "/camera_info" 
+  ros_type_name: "sensor_msgs/msg/CameraInfo"
+  gz_type_name: "gz.msgs.CameraInfo" 
+  direction: GZ_TO_ROS
+
+#LiDaR points for 2D map
+- ros_topic_name: "/scan"
+  gz_topic_name: "/lidar" 
+  ros_type_name: "sensor_msgs/msg/LaserScan"
+  gz_type_name: "gz.msgs.LaserScan" 
+  direction: GZ_TO_ROS

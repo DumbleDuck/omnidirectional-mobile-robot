@@ -1,0 +1,2397 @@
+<?xml version="1.0" ?>
+
+
+<robot name="URDF">
+  <!--World link for KDL-->
+  <!-- <link name="world"/> -->
+
+  <!-- Link chassisass -->
+  <link name="chassisass">
+    <inertial>
+      <origin xyz="-0.0402418 0.0449875 0.292938" rpy="0 0 0"/>
+      <mass value="3.72766"/>
+      <inertia ixx="0.08723" ixy="-0.00177458" ixz="0.00175593" iyy="0.0848641" iyz="-0.00140872" izz="0.17017"/>
+    </inertial>
+    <!-- Part cam -->
+    <visual>
+      <origin xyz="0.0360693 0.191043 0.304992" rpy="-0.00264074 0.026951 -0.488754"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/cam.stl"/>
+      </geometry>
+      <material name="cam_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0360693 0.191043 0.304992" rpy="-0.00264074 0.026951 -0.488754"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/cam.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part 20x20_alminum_profile_v2 -->
+    <visual>
+      <origin xyz="-0.216847 0.283122 0.282265" rpy="-0.426183 1.54372 2.75052"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/20x20_alminum_profile_v2.stl"/>
+      </geometry>
+      <material name="20x20_alminum_profile_v2_material">
+        <color rgba="0.0980392 0.0980392 0.0980392 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.216847 0.283122 0.282265" rpy="-0.426183 1.54372 2.75052"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/20x20_alminum_profile_v2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part 20x20_alminum_profile_v2_2 -->
+    <visual>
+      <origin xyz="0.253873 0.0669124 0.268245" rpy="1.47338 -1.54372 -0.391071"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/20x20_alminum_profile_v2.stl"/>
+      </geometry>
+      <material name="20x20_alminum_profile_v2_2_material">
+        <color rgba="0.0980392 0.0980392 0.0980392 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.253873 0.0669124 0.268245" rpy="1.47338 -1.54372 -0.391071"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/20x20_alminum_profile_v2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part profileadapter -->
+    <visual>
+      <origin xyz="-0.179384 -0.215836 0.276175" rpy="-1.56816 -0.0269516 2.65307"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/profileadapter.stl"/>
+      </geometry>
+      <material name="profileadapter_material">
+        <color rgba="0.627451 0.627451 0.627451 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.179384 -0.215836 0.276175" rpy="-1.56816 -0.0269516 2.65307"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/profileadapter.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part profileadapter_2 -->
+    <visual>
+      <origin xyz="0.244488 0.0492512 0.268297" rpy="-1.59546 0.0111937 -1.53582"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/profileadapter.stl"/>
+      </geometry>
+      <material name="profileadapter_2_material">
+        <color rgba="0.627451 0.627451 0.627451 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.244488 0.0492512 0.268297" rpy="-1.59546 0.0111937 -1.53582"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/profileadapter.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part profileadapter_3 -->
+    <visual>
+      <origin xyz="-0.196866 0.283827 0.281772" rpy="-1.54877 0.0157555 0.558884"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/profileadapter.stl"/>
+      </geometry>
+      <material name="profileadapter_3_material">
+        <color rgba="0.627451 0.627451 0.627451 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.196866 0.283827 0.281772" rpy="-1.54877 0.0157555 0.558884"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/profileadapter.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part plate -->
+    <visual>
+      <origin xyz="-0.000965875 0.0578483 0.29454" rpy="-0.0246613 0.011188 -1.53605"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/plate.stl"/>
+      </geometry>
+      <material name="plate_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.000965875 0.0578483 0.29454" rpy="-0.0246613 0.011188 -1.53605"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/plate.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part 20x20_alminum_profile_v2_3 -->
+    <visual>
+      <origin xyz="-0.168787 -0.232793 0.275734" rpy="-0.0157593 0.022023 -1.01226"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/20x20_alminum_profile_v2.stl"/>
+      </geometry>
+      <material name="20x20_alminum_profile_v2_3_material">
+        <color rgba="0.0980392 0.0980392 0.0980392 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.168787 -0.232793 0.275734" rpy="-0.0157593 0.022023 -1.01226"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/20x20_alminum_profile_v2.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <!--World to chassis dummy link-->
+  <!-- <joint name="world_to_chassis" type="fixed">
+    <parent link="world"/>
+    <child link="chassisass"/>
+    <origin xyz="0 0 -0.2" rpy="0 0 0"/>
+  </joint> -->
+
+  <!-- Lidar Link-->
+  <link name= "lidar_link"/>
+  
+  <!-- Chassis-Lidar joint (values from CAD model)-->
+  <joint name="lidar_joint" type="fixed">
+    <parent link="chassisass" />
+    <child link="lidar_link" />
+    <origin xyz="-0.04199 0.038112 .35" rpy="0 0 1.178097" />
+  </joint>
+
+
+  <!--Camera Link-->
+  <link name= "camera_link"/>
+
+  <!-- Chassis-Lidar joint-->
+  <joint name="camera_joint" type="fixed">
+    <parent link="chassisass" />
+    <child link="camera_link" />
+    <origin xyz="0.0360693 0.191043 0.304992" rpy="0 0 1" />
+  </joint>
+
+
+<!-- Side1 -->
+  <!-- Link sts3215_03a_v1 -->
+  <link name="sts3215_03a_v1">
+    <inertial>
+      <origin xyz="0.0142729 -0.0124 -0.013751" rpy="0 0 0"/>
+      <mass value="0.0427361"/>
+      <inertia ixx="9.25013e-06" ixy="-1.25847e-12" ixz="8.3716e-08" iyy="1.10467e-05" iyz="1.41189e-12" izz="5.97146e-06"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1 -->
+    <visual>
+      <origin xyz="0.0144 -0.0124 -0.01345" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_material">
+        <color rgba="0.627451 0.627451 0.627451 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0144 -0.0124 -0.01345" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+
+  <!-- Link wheelcoupling -->
+  <link name="wheelcoupling">
+    <inertial>
+      <origin xyz="1.64667e-11 1.23304e-11 -0.0215718" rpy="0 0 0"/>
+      <mass value="0.124751"/>
+      <inertia ixx="6.4139e-05" ixy="6.37628e-14" ixz="-7.67981e-15" iyy="6.4139e-05" iyz="-3.58656e-14" izz="9.76027e-05"/>
+    </inertial>
+    <!-- Part wheelcoupling -->
+    <visual>
+      <origin xyz="2.08167e-17 -5.55112e-17 5.55112e-17" rpy="1.5708 -1.71906e-15 2.88421"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/wheelcoupling.stl"/>
+      </geometry>
+      <material name="wheelcoupling_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="2.08167e-17 -5.55112e-17 5.55112e-17" rpy="1.5708 -1.71906e-15 2.88421"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/wheelcoupling.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dasar_stp -->
+    <visual>
+      <origin xyz="-1.31839e-16 -3.88578e-16 -0.009" rpy="0.257386 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_stp.stl"/>
+      </geometry>
+      <material name="dasar_stp_material">
+        <color rgba="0.74902 0.74902 0.74902 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.31839e-16 -3.88578e-16 -0.009" rpy="0.257386 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_stp.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dasar_1_stp -->
+    <visual>
+      <origin xyz="2.60209e-16 -6.38378e-16 -0.04" rpy="2.88421 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_1_stp.stl"/>
+      </geometry>
+      <material name="dasar_1_stp_material">
+        <color rgba="0.74902 0.74902 0.74902 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="2.60209e-16 -6.38378e-16 -0.04" rpy="2.88421 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_1_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+<!-- Rollers -->
+  <!-- Link roller_stp -->
+  <link name="roller_stp">
+    <inertial>
+      <origin xyz="-5.24902e-17 6.93889e-18 -9.57365e-17" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="1.07669e-23" ixz="-5.4737e-24" iyy="1.83967e-07" iyz="-2.20465e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp -->
+    <visual>
+      <origin xyz="-1.94289e-16 0.0400685 -1.11022e-16" rpy="3.14159 2.80112e-15 -9.16406e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.94289e-16 0.0400685 -1.11022e-16" rpy="3.14159 2.80112e-15 -9.16406e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp -->
+  <joint name="roller1.1_hub1" type="revolute">
+    <origin xyz="-0.0323055 -0.0228337 -0.0345" rpy="1.5708 7.80442e-16 -2.52631"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_2 -->
+  <link name="roller_stp_2">
+    <inertial>
+      <origin xyz="-4.5324e-17 3.46945e-17 -9.28724e-17" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="3.19931e-22" ixz="2.65397e-22" iyy="1.83967e-07" iyz="-1.74913e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_2 -->
+    <visual>
+      <origin xyz="-1.11022e-16 0.0400685 -1.11022e-16" rpy="3.14159 1.32282e-15 -2.27883e-16"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_2_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.11022e-16 0.0400685 -1.11022e-16" rpy="3.14159 1.32282e-15 -2.27883e-16"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_2 -->
+  <joint name="roller1.2_hub1" type="revolute">
+    <origin xyz="-0.0394247 0.00327394 -0.0345" rpy="-1.65365 -1.5708 0"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_3 -->
+  <link name="roller_stp_3">
+    <inertial>
+      <origin xyz="1.31839e-16 -1.18505e-16 1.53693e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="1.10519e-22" ixz="-2.28169e-22" iyy="1.83967e-07" iyz="1.18645e-22" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_3 -->
+    <visual>
+      <origin xyz="0.0400685 -2.498e-16 1.11022e-16" rpy="-1.4454e-15 -3.45099e-15 1.5708"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_3_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0400685 -2.498e-16 1.11022e-16" rpy="-1.4454e-15 -3.45099e-15 1.5708"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_3 -->
+  <joint name="roller1.3_hub1" type="revolute">
+    <origin xyz="-0.0280966 0.0278497 -0.0345" rpy="-2.35178 -1.5708 0"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_3"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_4 -->
+  <link name="roller_stp_4">
+    <inertial>
+      <origin xyz="-2.24035e-17 1.38778e-17 -1.48125e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-2.43403e-25" ixz="-1.51376e-23" iyy="1.83967e-07" iyz="-2.90818e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_4 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.63931e-16" rpy="3.14159 2.86792e-15 -1.08354e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_4_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.63931e-16" rpy="3.14159 2.86792e-15 -1.08354e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_4 -->
+  <joint name="roller1.4_hub1" type="revolute">
+    <origin xyz="-0.00362182 0.0393942 -0.0345" rpy="1.5708 4.69812e-16 1.66248"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_4"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_5 -->
+  <link name="roller_stp_5">
+    <inertial>
+      <origin xyz="-2.16519e-17 -3.01423e-31 -1.23225e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-1.52996e-23" ixz="-5.60777e-24" iyy="1.83967e-07" iyz="-1.9573e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_5 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.85792e-15 -7.39187e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_5_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.85792e-15 -7.39187e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_5 -->
+  <joint name="roller1.5_hub1" type="revolute">
+    <origin xyz="0.0225476 0.0325058 -0.0345" rpy="0.606452 1.5708 0"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_5"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_6 -->
+  <link name="roller_stp_6">
+    <inertial>
+      <origin xyz="-1.83707e-17 6.93889e-18 -1.52211e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-1.04302e-23" ixz="-1.84207e-23" iyy="1.83967e-07" iyz="-3.149e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_6 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.86997e-15 3.44405e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_6_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.86997e-15 3.44405e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_6 -->
+  <joint name="roller1.6_hub1" type="revolute">
+    <origin xyz="0.0381668 0.0104075 -0.0345" rpy="-1.30458 -1.5708 0"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_6"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_7 -->
+  <link name="roller_stp_7">
+    <inertial>
+      <origin xyz="1.15833e-17 1.38778e-17 -1.23352e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-2.13715e-23" ixz="-1.17576e-23" iyy="1.83967e-07" iyz="-2.24444e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_7 -->
+    <visual>
+      <origin xyz="-1.38778e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.90701e-15 2.98335e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_7_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.38778e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.90701e-15 2.98335e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_7 -->
+  <joint name="roller1.7_hub1" type="revolute">
+    <origin xyz="0.0359273 -0.0165605 -0.0345" rpy="1.5708 -3.11589e-15 -0.431919"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_7"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_8 -->
+  <link name="roller_stp_8">
+    <inertial>
+      <origin xyz="-1.98566e-17 4.16334e-17 -9.34696e-17" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-1.04608e-23" ixz="-2.36527e-23" iyy="1.83967e-07" iyz="-3.10636e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_8 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.11022e-16" rpy="3.14159 2.87375e-15 -2.81093e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_8_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.11022e-16" rpy="3.14159 2.87375e-15 -2.81093e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_8 -->
+  <joint name="roller1.8_hub1" type="revolute">
+    <origin xyz="0.016877 -0.0357797 -0.0345" rpy="0.440746 -1.5708 0"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_8"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_9 -->
+  <link name="roller_stp_9">
+    <inertial>
+      <origin xyz="5.36739e-17 9.02056e-17 1.85635e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-2.62217e-22" ixz="-3.31891e-22" iyy="1.83967e-07" iyz="1.4051e-22" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_9 -->
+    <visual>
+      <origin xyz="1.66533e-16 0.0400685 2.22045e-16" rpy="-3.41904e-15 -4.50399e-15 3.14159"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_9_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.66533e-16 0.0400685 2.22045e-16" rpy="-3.41904e-15 -4.50399e-15 3.14159"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_9 -->
+  <joint name="roller1.9_hub1" type="revolute">
+    <origin xyz="-0.0100702 -0.0382572 -0.0345" rpy="-0.257386 -1.5708 0"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_9"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_10 -->
+  <link name="roller_stp_10">
+    <inertial>
+      <origin xyz="-2.08167e-17 3.67953e-17 1.56355e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="3.9069e-22" ixz="-1.3444e-22" iyy="1.83967e-07" iyz="8.15821e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_10 -->
+    <visual>
+      <origin xyz="-0.0400685 1.80411e-16 1.94289e-16" rpy="-3.4571e-15 -2.276e-15 -1.5708"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_10_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0400685 1.80411e-16 1.94289e-16" rpy="-3.4571e-15 -2.276e-15 -1.5708"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_10 -->
+  <joint name="roller1.10_hub1" type="revolute">
+    <origin xyz="0.0394247 -0.00327394 -0.0145" rpy="-1.48794 1.5708 0"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_10"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_11 -->
+  <link name="roller_stp_11">
+    <inertial>
+      <origin xyz="3.37656e-17 4.85723e-17 -1.50616e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="1.2528e-23" ixz="5.90654e-24" iyy="1.83967e-07" iyz="-1.60565e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_11 -->
+    <visual>
+      <origin xyz="-1.11022e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.86044e-15 7.5009e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_11_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.11022e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.86044e-15 7.5009e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_11 -->
+  <joint name="roller1.11_hub1" type="revolute">
+    <origin xyz="0.0323055 0.0228337 -0.0145" rpy="0.955517 1.5708 0"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_11"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_12 -->
+  <link name="roller_stp_12">
+    <inertial>
+      <origin xyz="-7.71178e-17 6.93889e-18 -1.24686e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="8.80456e-24" ixz="4.58326e-24" iyy="1.83967e-07" iyz="-6.64323e-24" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_12 -->
+    <visual>
+      <origin xyz="-2.22045e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.80301e-15 5.82355e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_12_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-2.22045e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.80301e-15 5.82355e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_12 -->
+  <joint name="roller1.12_hub1" type="revolute">
+    <origin xyz="0.0280966 -0.0278497 -0.0145" rpy="1.5708 1.00629e-15 -0.780984"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_12"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_13 -->
+  <link name="roller_stp_13">
+    <inertial>
+      <origin xyz="-2.24028e-17 -5.55112e-17 -1.47405e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="2.56581e-24" ixz="-1.95736e-23" iyy="1.83967e-07" iyz="-3.46836e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_13 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.63064e-16" rpy="3.14159 2.87966e-15 4.45421e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_13_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.63064e-16" rpy="3.14159 2.87966e-15 4.45421e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_13 -->
+  <joint name="roller1.13_hub1" type="revolute">
+    <origin xyz="0.00362182 -0.0393942 -0.0145" rpy="1.5708 -5.87377e-16 -1.47912"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_13"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_14 -->
+  <link name="roller_stp_14">
+    <inertial>
+      <origin xyz="-4.11105e-17 5.55112e-17 1.8704e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-1.80538e-22" ixz="-2.55712e-22" iyy="1.83967e-07" iyz="6.84897e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_14 -->
+    <visual>
+      <origin xyz="0 0.0400685 2.22045e-16" rpy="-3.38397e-15 -4.0717e-15 -3.14159"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_14_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0.0400685 2.22045e-16" rpy="-3.38397e-15 -4.0717e-15 -3.14159"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_14 -->
+  <joint name="roller1.14_hub1" type="revolute">
+    <origin xyz="-0.0225476 -0.0325058 -0.0145" rpy="0.606452 1.5708 0"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_14"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_15 -->
+  <link name="roller_stp_15">
+    <inertial>
+      <origin xyz="-2.30572e-17 4.85723e-17 -1.25045e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-5.16717e-24" ixz="-1.17002e-23" iyy="1.83967e-07" iyz="-2.25986e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_15 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86802e-15 -5.39139e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_15_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86802e-15 -5.39139e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_15 -->
+  <joint name="roller1.15_hub1" type="revolute">
+    <origin xyz="-0.0381668 -0.0104075 -0.0145" rpy="-1.30458 -1.5708 0"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_15"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_16 -->
+  <link name="roller_stp_16">
+    <inertial>
+      <origin xyz="-2.27582e-17 3.46945e-17 -1.80451e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-3.59082e-24" ixz="1.72783e-24" iyy="1.83967e-07" iyz="-1.38276e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_16 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.94289e-16" rpy="3.14159 2.72082e-15 -3.78837e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_16_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.94289e-16" rpy="3.14159 2.72082e-15 -3.78837e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_16 -->
+  <joint name="roller1.16_hub1" type="revolute">
+    <origin xyz="0.0100702 0.0382572 -0.0145" rpy="-0.257386 -1.5708 0"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_16"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_17 -->
+  <link name="roller_stp_17">
+    <inertial>
+      <origin xyz="3.24553e-17 6.93889e-18 -1.25203e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="7.01226e-25" ixz="-6.7712e-24" iyy="1.83967e-07" iyz="-1.75953e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_17 -->
+    <visual>
+      <origin xyz="-1.11022e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.87705e-15 -2.19814e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_17_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.11022e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.87705e-15 -2.19814e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_17 -->
+  <joint name="roller1.17_hub1" type="revolute">
+    <origin xyz="-0.0359273 0.0165605 -0.0145" rpy="1.5708 1.09803e-15 -0.431919"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_17"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_18 -->
+  <link name="roller_stp_18">
+    <inertial>
+      <origin xyz="-2.14899e-17 -4.85723e-17 -1.12067e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="2.97382e-24" ixz="-1.19905e-23" iyy="1.83967e-07" iyz="-1.90517e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_18 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.249e-16" rpy="3.14159 2.85128e-15 2.94545e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_18_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.249e-16" rpy="3.14159 2.85128e-15 2.94545e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling to roller_stp_18 -->
+  <joint name="roller1.18_hub1" type="revolute">
+    <origin xyz="-0.016877 0.0357797 -0.0145" rpy="1.5708 2.08739e-15 -1.13005"/>
+    <parent link="wheelcoupling"/>
+    <child link="roller_stp_18"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+
+
+  <!-- Joint from sts3215_03a_v1 to wheelcoupling -->
+  <joint name="coupling1_servo1" type="revolute">
+    <origin xyz="-0.0043 -0.0124 -0.00095" rpy="3.14159 -1.5708 0"/>
+    <parent link="sts3215_03a_v1"/>
+    <child link="wheelcoupling"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+
+
+  <!-- Joint from chassisass to sts3215_03a_v1 -->
+  <joint name="servo1_chassis" type="fixed">
+    <origin xyz="-0.225961 0.329791 0.262967" rpy="1.55504 0.022023 -1.01226"/>
+    <parent link="chassisass"/>
+    <child link="sts3215_03a_v1"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+
+
+
+<!-- Side 2 -->
+  <!-- Link sts3215_03a_v1_2 -->
+  <link name="sts3215_03a_v1_2">
+    <inertial>
+      <origin xyz="0.0142729 -0.0124 -0.013751" rpy="0 0 0"/>
+      <mass value="0.0427361"/>
+      <inertia ixx="9.25013e-06" ixy="-1.25847e-12" ixz="8.3716e-08" iyy="1.10467e-05" iyz="1.41189e-12" izz="5.97146e-06"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1_2 -->
+    <visual>
+      <origin xyz="0.0144 -0.0124 -0.01345" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_2_material">
+        <color rgba="0.627451 0.627451 0.627451 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0144 -0.0124 -0.01345" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Link wheelcoupling_2 -->
+  <link name="wheelcoupling_2">
+    <inertial>
+      <origin xyz="1.27851e-11 1.61161e-11 -0.0215718" rpy="0 0 0"/>
+      <mass value="0.124751"/>
+      <inertia ixx="6.4139e-05" ixy="-1.48781e-14" ixz="1.70253e-15" iyy="6.4139e-05" iyz="-3.66377e-14" izz="9.76027e-05"/>
+    </inertial>
+    <!-- Part wheelcoupling_2 -->
+    <visual>
+      <origin xyz="-2.77556e-17 -2.77556e-17 0" rpy="1.5708 4.24058e-17 5.00326e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/wheelcoupling.stl"/>
+      </geometry>
+      <material name="wheelcoupling_2_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-2.77556e-17 -2.77556e-17 0" rpy="1.5708 4.24058e-17 5.00326e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/wheelcoupling.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dasar_stp_2 -->
+    <visual>
+      <origin xyz="-1.94289e-16 -4.16334e-16 -0.009" rpy="-5.00326e-17 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_stp.stl"/>
+      </geometry>
+      <material name="dasar_stp_2_material">
+        <color rgba="0.74902 0.74902 0.74902 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.94289e-16 -4.16334e-16 -0.009" rpy="-5.00326e-17 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_stp.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dasar_1_stp_2 -->
+    <visual>
+      <origin xyz="-3.60822e-16 -1.38778e-16 -0.04" rpy="3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_1_stp.stl"/>
+      </geometry>
+      <material name="dasar_1_stp_2_material">
+        <color rgba="0.74902 0.74902 0.74902 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-3.60822e-16 -1.38778e-16 -0.04" rpy="3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_1_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+<!-- Rollers -->  
+  <!-- Link roller_stp_19 -->
+  <link name="roller_stp_19">
+    <inertial>
+      <origin xyz="-4.78546e-17 -2.94979e-31 -1.24058e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-1.71404e-23" ixz="-1.69745e-23" iyy="1.83967e-07" iyz="-1.97907e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_19 -->
+    <visual>
+      <origin xyz="-1.94289e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.88495e-15 -4.5168e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_19_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.94289e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.88495e-15 -4.5168e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_19 -->
+  <joint name="roller2.1_hub2" type="revolute">
+    <origin xyz="0.0254289 -0.030305 -0.0345" rpy="-1.5708 0.0323826 2.26893"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_19"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_20 -->
+  <link name="roller_stp_20">
+    <inertial>
+      <origin xyz="-2.27613e-17 6.245e-17 -1.27421e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="1.23181e-24" ixz="-1.58795e-23" iyy="1.83967e-07" iyz="5.7588e-26" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_20 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.87838e-15 -1.17455e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_20_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.87838e-15 -1.17455e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_20 -->
+  <joint name="roller2.2_hub2" type="revolute">
+    <origin xyz="0.0389594 -0.00686959 -0.0345" rpy="-1.5708 -0.982769 2.96706"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_20"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_21 -->
+  <link name="roller_stp_21">
+    <inertial>
+      <origin xyz="-4.7473e-17 6.93889e-18 -9.43626e-17" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-6.03446e-24" ixz="-3.36533e-23" iyy="1.83967e-07" iyz="-3.62978e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_21 -->
+    <visual>
+      <origin xyz="-1.94289e-16 0.0400685 -1.11022e-16" rpy="3.14159 2.90328e-15 2.4723e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_21_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.94289e-16 0.0400685 -1.11022e-16" rpy="3.14159 2.90328e-15 2.4723e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_21 -->
+  <joint name="roller2.3_hub2" type="revolute">
+    <origin xyz="0.0342603 0.0197802 -0.0345" rpy="-1.5708 0.385544 0.523599"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_21"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_22 -->
+  <link name="roller_stp_22">
+    <inertial>
+      <origin xyz="-4.94276e-17 -4.85723e-17 -1.23992e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-2.22278e-24" ixz="-3.66491e-23" iyy="1.83967e-07" iyz="-2.65843e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_22 -->
+    <visual>
+      <origin xyz="-1.94289e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.91464e-15 -3.33764e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_22_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.94289e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.91464e-15 -3.33764e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_22 -->
+  <joint name="roller2.4_hub2" type="revolute">
+    <origin xyz="0.0135304 0.0371746 -0.0345" rpy="-1.5708 0.0311551 1.22173"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_22"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_23 -->
+  <link name="roller_stp_23">
+    <inertial>
+      <origin xyz="-3.1284e-17 6.93889e-18 -1.23323e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-1.75214e-23" ixz="-2.2618e-23" iyy="1.83967e-07" iyz="-3.54179e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_23 -->
+    <visual>
+      <origin xyz="-1.80411e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.90858e-15 1.9966e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_23_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.80411e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.90858e-15 1.9966e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_23 -->
+  <joint name="roller2.5_hub2" type="revolute">
+    <origin xyz="-0.0135304 0.0371746 -0.0345" rpy="-1.5708 0.0363385 1.91986"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_23"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_24 -->
+  <link name="roller_stp_24">
+    <inertial>
+      <origin xyz="-1.06272e-17 -4.85723e-17 -1.24409e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="2.81996e-23" ixz="-1.79931e-23" iyy="1.83967e-07" iyz="-1.78302e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_24 -->
+    <visual>
+      <origin xyz="-1.52656e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86918e-15 9.1328e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_24_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.52656e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86918e-15 9.1328e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_24 -->
+  <joint name="roller2.6_hub2" type="revolute">
+    <origin xyz="-0.0342603 0.0197802 -0.0345" rpy="-1.5708 0.024521 2.61799"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_24"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_25 -->
+  <link name="roller_stp_25">
+    <inertial>
+      <origin xyz="1.95298e-18 -2.80089e-31 -1.53628e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="2.4657e-23" ixz="-6.37076e-23" iyy="1.83967e-07" iyz="-1.61029e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_25 -->
+    <visual>
+      <origin xyz="-1.38778e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.90588e-15 3.96858e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_25_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.38778e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.90588e-15 3.96858e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_25 -->
+  <joint name="roller2.7_hub2" type="revolute">
+    <origin xyz="-0.0389594 -0.00686959 -0.0345" rpy="-1.5708 -0.00122778 0.174533"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_25"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_26 -->
+  <link name="roller_stp_26">
+    <inertial>
+      <origin xyz="3.33355e-17 6.245e-17 -1.66066e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="2.26238e-24" ixz="-1.69634e-23" iyy="1.83967e-07" iyz="-2.8978e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_26 -->
+    <visual>
+      <origin xyz="-1.11022e-16 0.0400685 -1.83881e-16" rpy="3.14159 2.83659e-15 8.47374e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_26_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.11022e-16 0.0400685 -1.83881e-16" rpy="3.14159 2.83659e-15 8.47374e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_26 -->
+  <joint name="roller2.8_hub2" type="revolute">
+    <origin xyz="-0.0254289 -0.030305 -0.0345" rpy="-1.5708 0.0226402 0.872665"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_26"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_27 -->
+  <link name="roller_stp_27">
+    <inertial>
+      <origin xyz="-2.20506e-17 6.245e-17 -1.53396e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="2.97358e-24" ixz="-5.46519e-23" iyy="1.83967e-07" iyz="-2.36634e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_27 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.87756e-15 1.54583e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_27_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.87756e-15 1.54583e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_27 -->
+  <joint name="roller2.9_hub2" type="revolute">
+    <origin xyz="-4.16334e-16 -0.0395604 -0.0345" rpy="-1.5708 0.0359122 1.5708"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_27"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_28 -->
+  <link name="roller_stp_28">
+    <inertial>
+      <origin xyz="-2.61524e-17 6.93889e-18 -1.24412e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-7.2308e-24" ixz="-1.7816e-23" iyy="1.83967e-07" iyz="-1.77985e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_28 -->
+    <visual>
+      <origin xyz="-1.70003e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86933e-15 -5.57903e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_28_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.70003e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86933e-15 -5.57903e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_28 -->
+  <joint name="roller2.10_hub2" type="revolute">
+    <origin xyz="0.0342603 -0.0197802 -0.0145" rpy="-1.5708 0.024521 2.61799"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_28"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_29 -->
+  <link name="roller_stp_29">
+    <inertial>
+      <origin xyz="-4.38636e-17 1.38778e-17 -1.23566e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-2.85193e-23" ixz="-1.72646e-23" iyy="1.83967e-07" iyz="-1.46459e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_29 -->
+    <visual>
+      <origin xyz="-1.94289e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.82863e-15 -7.41683e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_29_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.94289e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.82863e-15 -7.41683e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_29 -->
+  <joint name="roller2.11_hub2" type="revolute">
+    <origin xyz="0.0389594 0.00686959 -0.0145" rpy="-1.5708 -0.00122778 0.174533"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_29"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_30 -->
+  <link name="roller_stp_30">
+    <inertial>
+      <origin xyz="5.85552e-18 6.93889e-18 -1.54361e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="2.02174e-24" ixz="-1.61945e-23" iyy="1.83967e-07" iyz="-2.62295e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_30 -->
+    <visual>
+      <origin xyz="-1.38778e-16 0.0400685 -1.70003e-16" rpy="3.14159 2.86827e-15 1.40426e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_30_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.38778e-16 0.0400685 -1.70003e-16" rpy="3.14159 2.86827e-15 1.40426e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_30 -->
+  <joint name="roller2.12_hub2" type="revolute">
+    <origin xyz="0.0254289 0.030305 -0.0145" rpy="-1.5708 0.0226402 0.872665"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_30"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_31 -->
+  <link name="roller_stp_31">
+    <inertial>
+      <origin xyz="-2.05367e-17 6.93889e-18 -1.21784e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-1.66643e-24" ixz="-9.05772e-24" iyy="1.83967e-07" iyz="-3.0131e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_31 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.85973e-15 2.80202e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_31_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.85973e-15 2.80202e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_31 -->
+  <joint name="roller2.13_hub2" type="revolute">
+    <origin xyz="0.0135304 -0.0371746 -0.0145" rpy="-1.5708 0.0363385 1.91986"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_31"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_32 -->
+  <link name="roller_stp_32">
+    <inertial>
+      <origin xyz="-5.0005e-17 6.93889e-18 -1.51766e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="1.65044e-23" ixz="-2.54473e-23" iyy="1.83967e-07" iyz="-1.66371e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_32 -->
+    <visual>
+      <origin xyz="-1.94289e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.85533e-15 8.40485e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_32_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.94289e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.85533e-15 8.40485e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_32 -->
+  <joint name="roller2.14_hub2" type="revolute">
+    <origin xyz="-0.0389594 0.00686959 -0.0145" rpy="-1.5708 0.0137011 2.96706"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_32"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_33 -->
+  <link name="roller_stp_33">
+    <inertial>
+      <origin xyz="-5.13166e-17 5.55112e-17 -1.25157e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-3.7619e-23" ixz="-3.58323e-23" iyy="1.83967e-07" iyz="-1.12436e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_33 -->
+    <visual>
+      <origin xyz="-2.01228e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.90448e-15 -6.9712e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_33_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-2.01228e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.90448e-15 -6.9712e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_33 -->
+  <joint name="roller2.15_hub2" type="revolute">
+    <origin xyz="-0.0254289 0.030305 -0.0145" rpy="-1.5708 0.0323826 2.26893"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_33"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_34 -->
+  <link name="roller_stp_34">
+    <inertial>
+      <origin xyz="-2.36084e-17 -2.82154e-31 -1.25386e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="1.09524e-23" ixz="-2.5712e-23" iyy="1.83967e-07" iyz="-1.97249e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_34 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.77806e-15 1.9953e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_34_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.77806e-15 1.9953e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_34 -->
+  <joint name="roller2.16_hub2" type="revolute">
+    <origin xyz="-1.66533e-16 0.0395604 -0.0145" rpy="-1.5708 0.0359122 1.5708"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_34"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_35 -->
+  <link name="roller_stp_35">
+    <inertial>
+      <origin xyz="2.94982e-17 5.55112e-17 -9.39149e-17" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="2.22453e-23" ixz="-2.91693e-23" iyy="1.83967e-07" iyz="-2.76259e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_35 -->
+    <visual>
+      <origin xyz="-1.11022e-16 0.0400685 -1.11022e-16" rpy="3.14159 2.82949e-15 2.13254e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_35_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.11022e-16 0.0400685 -1.11022e-16" rpy="3.14159 2.82949e-15 2.13254e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_35 -->
+  <joint name="roller2.17_hub2" type="revolute">
+    <origin xyz="-0.0342603 -0.0197802 -0.0145" rpy="-1.5708 0.0113937 0.523599"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_35"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_36 -->
+  <link name="roller_stp_36">
+    <inertial>
+      <origin xyz="3.26221e-17 6.245e-17 -1.27969e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="3.77466e-24" ixz="-2.5824e-23" iyy="1.83967e-07" iyz="-3.64999e-24" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_36 -->
+    <visual>
+      <origin xyz="-1.11022e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.90965e-15 -1.11181e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_36_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.11022e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.90965e-15 -1.11181e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_2 to roller_stp_36 -->
+  <joint name="roller2.18_hub2" type="revolute">
+    <origin xyz="-0.0135304 -0.0371746 -0.0145" rpy="-1.5708 0.0311551 1.22173"/>
+    <parent link="wheelcoupling_2"/>
+    <child link="roller_stp_36"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+
+
+  <!-- Joint from sts3215_03a_v1_2 to wheelcoupling_2 -->
+  <joint name="coupling2_servo2" type="revolute">
+    <origin xyz="-0.0043 -0.0124 -0.00095" rpy="-1.5708 -1.0694 -1.5708"/>
+    <parent link="sts3215_03a_v1_2"/>
+    <child link="wheelcoupling_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+
+
+  <!-- Joint from chassisass to sts3215_03a_v1_2 -->
+  <joint name="servo2_chassis" type="fixed">
+    <origin xyz="-0.205211 -0.26329 0.256324" rpy="1.59775 0.00263355 1.08234"/>
+    <parent link="chassisass"/>
+    <child link="sts3215_03a_v1_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+
+<!-- Side3 -->
+  <!-- Link sts3215_03a_v1_3 -->
+  <link name="sts3215_03a_v1_3">
+    <inertial>
+      <origin xyz="0.0142729 -0.0124 -0.013751" rpy="0 0 0"/>
+      <mass value="0.0427361"/>
+      <inertia ixx="9.25013e-06" ixy="-1.25847e-12" ixz="8.3716e-08" iyy="1.10467e-05" iyz="1.41189e-12" izz="5.97146e-06"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1_3 -->
+    <visual>
+      <origin xyz="0.0144 -0.0124 -0.01345" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_3_material">
+        <color rgba="0.627451 0.627451 0.627451 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0144 -0.0124 -0.01345" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link wheelcoupling_3 -->
+  <link name="wheelcoupling_3">
+    <inertial>
+      <origin xyz="1.46672e-11 -1.44248e-11 -0.0215718" rpy="0 0 0"/>
+      <mass value="0.124751"/>
+      <inertia ixx="6.4139e-05" ixy="-1.83699e-14" ixz="-3.66117e-14" iyy="6.4139e-05" iyz="2.19812e-15" izz="9.76027e-05"/>
+    </inertial>
+    <!-- Part wheelcoupling_3 -->
+    <visual>
+      <origin xyz="-6.93889e-18 5.55112e-17 -1.11022e-16" rpy="1.5708 2.4507e-15 1.46438"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/wheelcoupling.stl"/>
+      </geometry>
+      <material name="wheelcoupling_3_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-6.93889e-18 5.55112e-17 -1.11022e-16" rpy="1.5708 2.4507e-15 1.46438"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/wheelcoupling.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dasar_stp_3 -->
+    <visual>
+      <origin xyz="4.85723e-17 5.55112e-17 -0.009" rpy="1.67721 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_stp.stl"/>
+      </geometry>
+      <material name="dasar_stp_3_material">
+        <color rgba="0.74902 0.74902 0.74902 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="4.85723e-17 5.55112e-17 -0.009" rpy="1.67721 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_stp.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part dasar_1_stp_3 -->
+    <visual>
+      <origin xyz="1.17961e-16 -5.55112e-17 -0.04" rpy="1.46438 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_1_stp.stl"/>
+      </geometry>
+      <material name="dasar_1_stp_3_material">
+        <color rgba="0.74902 0.74902 0.74902 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.17961e-16 -5.55112e-17 -0.04" rpy="1.46438 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/dasar_1_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+<!-- Rollers -->  
+  <!-- Link roller_stp_37 -->
+  <link name="roller_stp_37">
+    <inertial>
+      <origin xyz="8.00102e-18 -4.85723e-17 -1.535e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-1.10917e-23" ixz="-1.59038e-23" iyy="1.83967e-07" iyz="-4.25178e-24" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_37 -->
+    <visual>
+      <origin xyz="-1.38778e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.84157e-15 -3.69305e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_37_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.38778e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.84157e-15 -3.69305e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_37 -->
+  <joint name="roller3.1_hub3" type="revolute">
+    <origin xyz="-0.0328345 -0.0220663 -0.0345" rpy="-1.5708 0.752409 0.591719"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_37"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_38 -->
+  <link name="roller_stp_38">
+    <inertial>
+      <origin xyz="-2.18718e-17 6.93889e-18 -1.24469e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-7.8522e-25" ixz="-8.19529e-24" iyy="1.83967e-07" iyz="-1.69828e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_38 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.83719e-15 -5.0976e-19"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_38_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.83719e-15 -5.0976e-19"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_38 -->
+  <joint name="roller3.2_hub3" type="revolute">
+    <origin xyz="-0.0109687 -0.0380094 -0.0345" rpy="1.5708 -6.4092e-15 -1.85174"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_38"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_39 -->
+  <link name="roller_stp_39">
+    <inertial>
+      <origin xyz="-7.60597e-19 5.55112e-17 -1.76648e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-3.44153e-23" ixz="-3.50336e-22" iyy="1.83967e-07" iyz="-9.22878e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_39 -->
+    <visual>
+      <origin xyz="-3.33067e-16 0.0400685 -2.15106e-16" rpy="3.14159 4.7127e-15 4.49979e-15"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_39_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-3.33067e-16 0.0400685 -2.15106e-16" rpy="3.14159 4.7127e-15 4.49979e-15"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_39 -->
+  <joint name="roller3.3_hub3" type="revolute">
+    <origin xyz="0.0160294 -0.0361674 -0.0345" rpy="0.417186 -1.5708 0"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_39"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_40 -->
+  <link name="roller_stp_40">
+    <inertial>
+      <origin xyz="-4.99187e-17 6.93889e-18 -1.24285e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="6.94514e-25" ixz="-2.22496e-23" iyy="1.83967e-07" iyz="-1.66208e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_40 -->
+    <visual>
+      <origin xyz="-1.94289e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86502e-15 2.63387e-19"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_40_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.94289e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86502e-15 2.63387e-19"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_40 -->
+  <joint name="roller3.4_hub3" type="revolute">
+    <origin xyz="0.0355272 -0.0174023 -0.0345" rpy="1.5708 -0.113757 2.68611"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_40"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_41 -->
+  <link name="roller_stp_41">
+    <inertial>
+      <origin xyz="-2.21204e-17 -6.93889e-18 -1.24205e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-2.00723e-25" ixz="-1.70159e-23" iyy="1.83967e-07" iyz="-2.29937e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_41 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86645e-15 -3.53722e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_41_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86645e-15 -3.53722e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_41 -->
+  <joint name="roller3.5_hub3" type="revolute">
+    <origin xyz="0.0384014 0.0095055 -0.0345" rpy="-1.81345 1.5708 0"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_41"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_42 -->
+  <link name="roller_stp_42">
+    <inertial>
+      <origin xyz="-2.18131e-17 -2.94547e-31 -1.22754e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-4.72938e-25" ixz="-1.71349e-23" iyy="1.83967e-07" iyz="-1.43316e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_42 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86591e-15 2.65278e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_42_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86591e-15 2.65278e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_42 -->
+  <joint name="roller3.6_hub3" type="revolute">
+    <origin xyz="0.0233072 0.0319656 -0.0345" rpy="0.630012 1.5708 0"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_42"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_43 -->
+  <link name="roller_stp_43">
+    <inertial>
+      <origin xyz="3.34269e-17 1.38778e-17 -1.35098e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-7.19092e-25" ixz="-1.74021e-23" iyy="1.83967e-07" iyz="-1.56602e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_43 -->
+    <visual>
+      <origin xyz="-1.11022e-16 0.0400685 -1.49186e-16" rpy="3.14159 2.86599e-15 -5.45409e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_43_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.11022e-16 0.0400685 -1.49186e-16" rpy="3.14159 2.86599e-15 -5.45409e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_43 -->
+  <joint name="roller3.7_hub3" type="revolute">
+    <origin xyz="-0.00269276 0.0394686 -0.0345" rpy="0.0681197 -1.5708 0"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_43"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_44 -->
+  <link name="roller_stp_44">
+    <inertial>
+      <origin xyz="8.73213e-17 1.38778e-17 -1.76562e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-8.9079e-24" ixz="-2.64229e-23" iyy="1.83967e-07" iyz="-4.29258e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_44 -->
+    <visual>
+      <origin xyz="-5.55112e-17 0.0400685 -1.94289e-16" rpy="3.14159 2.85831e-15 -9.03154e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_44_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-5.55112e-17 0.0400685 -1.94289e-16" rpy="3.14159 2.85831e-15 -9.03154e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_44 -->
+  <joint name="roller3.8_hub3" type="revolute">
+    <origin xyz="-0.0274327 0.0285038 -0.0345" rpy="-1.5708 -1.13971 -0.804545"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_44"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_45 -->
+  <link name="roller_stp_45">
+    <inertial>
+      <origin xyz="3.32644e-17 2.08167e-17 -1.24466e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-7.02145e-26" ixz="-1.82497e-23" iyy="1.83967e-07" iyz="-1.5306e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_45 -->
+    <visual>
+      <origin xyz="-1.11022e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86427e-15 -5.98159e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_45_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.11022e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86427e-15 -5.98159e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_45 -->
+  <joint name="roller3.9_hub3" type="revolute">
+    <origin xyz="-0.0393366 0.00420181 -0.0345" rpy="-1.5708 1.54135 -0.106413"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_45"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_46 -->
+  <link name="roller_stp_46">
+    <inertial>
+      <origin xyz="1.45717e-16 8.49051e-17 1.11013e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-5.40547e-22" ixz="-4.60436e-22" iyy="1.83967e-07" iyz="-6.77745e-22" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_46 -->
+    <visual>
+      <origin xyz="-0.0400685 5.82867e-16 2.22045e-16" rpy="-5.2814e-15 -6.48785e-15 -1.5708"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_46_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0400685 5.82867e-16 2.22045e-16" rpy="-5.2814e-15 -6.48785e-15 -1.5708"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_46 -->
+  <joint name="roller3.10_hub3" type="revolute">
+    <origin xyz="-0.0233072 -0.0319656 -0.0145" rpy="0.630012 1.5708 0"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_46"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_47 -->
+  <link name="roller_stp_47">
+    <inertial>
+      <origin xyz="-2.21301e-17 6.93889e-18 -1.34176e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="1.00762e-24" ixz="-2.01924e-23" iyy="1.83967e-07" iyz="-2.13462e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_47 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.49186e-16" rpy="3.14159 2.87053e-15 2.78872e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_47_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.49186e-16" rpy="3.14159 2.87053e-15 2.78872e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_47 -->
+  <joint name="roller3.11_hub3" type="revolute">
+    <origin xyz="0.00269276 -0.0394686 -0.0145" rpy="1.5708 1.13672e-14 1.63892"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_47"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_48 -->
+  <link name="roller_stp_48">
+    <inertial>
+      <origin xyz="6.13556e-17 6.245e-17 -9.64575e-17" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="1.03222e-24" ixz="-4.39668e-23" iyy="1.83967e-07" iyz="-1.70105e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_48 -->
+    <visual>
+      <origin xyz="-8.32667e-17 0.0400685 -1.11022e-16" rpy="3.14159 2.94673e-15 8.38665e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_48_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-8.32667e-17 0.0400685 -1.11022e-16" rpy="3.14159 2.94673e-15 8.38665e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_48 -->
+  <joint name="roller3.12_hub3" type="revolute">
+    <origin xyz="0.0274327 -0.0285038 -0.0145" rpy="-1.5708 0.0588769 2.33705"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_48"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_49 -->
+  <link name="roller_stp_49">
+    <inertial>
+      <origin xyz="3.35467e-17 6.93889e-18 -1.24391e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="1.32013e-24" ixz="-1.73347e-23" iyy="1.83967e-07" iyz="-1.75725e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_49 -->
+    <visual>
+      <origin xyz="-1.11022e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86379e-15 8.62107e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_49_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.11022e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86379e-15 8.62107e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_49 -->
+  <joint name="roller3.13_hub3" type="revolute">
+    <origin xyz="0.0393366 -0.00420181 -0.0145" rpy="1.46438 -1.5708 0"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_49"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_50 -->
+  <link name="roller_stp_50">
+    <inertial>
+      <origin xyz="-2.27569e-17 2.77556e-17 -1.51946e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="4.3895e-24" ixz="-1.90196e-23" iyy="1.83967e-07" iyz="5.6428e-24" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_50 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.86753e-15 5.52918e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_50_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.66533e-16" rpy="3.14159 2.86753e-15 5.52918e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_50 -->
+  <joint name="roller3.14_hub3" type="revolute">
+    <origin xyz="0.0328345 0.0220663 -0.0145" rpy="-2.16251 1.5708 0"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_50"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_51 -->
+  <link name="roller_stp_51">
+    <inertial>
+      <origin xyz="-2.19092e-17 2.77556e-17 -1.41679e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-1.15516e-24" ixz="-1.73848e-23" iyy="1.83967e-07" iyz="-1.12389e-24" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_51 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.52656e-16" rpy="3.14159 2.86902e-15 -3.4549e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_51_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.52656e-16" rpy="3.14159 2.86902e-15 -3.4549e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_51 -->
+  <joint name="roller3.15_hub3" type="revolute">
+    <origin xyz="0.0109687 0.0380094 -0.0145" rpy="-0.280946 -1.5708 0"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_51"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_52 -->
+  <link name="roller_stp_52">
+    <inertial>
+      <origin xyz="-2.20017e-17 6.93889e-18 -1.265e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-2.55064e-25" ixz="-1.79656e-23" iyy="1.83967e-07" iyz="-1.06541e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_52 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.87284e-15 -8.70309e-19"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_52_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.87284e-15 -8.70309e-19"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_52 -->
+  <joint name="roller3.16_hub3" type="revolute">
+    <origin xyz="-0.0160294 0.0361674 -0.0145" rpy="-0.417186 1.5708 0"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_52"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_53 -->
+  <link name="roller_stp_53">
+    <inertial>
+      <origin xyz="-2.17359e-17 1.38778e-17 -1.2241e-16" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-2.46715e-24" ixz="-1.73223e-23" iyy="1.83967e-07" iyz="-3.78778e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_53 -->
+    <visual>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86517e-15 -6.26028e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_53_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.66533e-16 0.0400685 -1.38778e-16" rpy="3.14159 2.86517e-15 -6.26028e-18"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_53 -->
+  <joint name="roller3.17_hub3" type="revolute">
+    <origin xyz="-0.0355272 0.0174023 -0.0145" rpy="-1.11532 1.5708 0"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_53"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+  <!-- Link roller_stp_54 -->
+  <link name="roller_stp_54">
+    <inertial>
+      <origin xyz="3.32496e-17 6.93889e-18 -9.61559e-17" rpy="0 0 0"/>
+      <mass value="0.00434061"/>
+      <inertia ixx="1.83967e-07" ixy="-8.33378e-25" ixz="-1.80098e-23" iyy="1.83967e-07" iyz="-2.31339e-23" izz="1.77708e-07"/>
+    </inertial>
+    <!-- Part roller_stp_54 -->
+    <visual>
+      <origin xyz="-1.11022e-16 0.0400685 -1.11022e-16" rpy="3.14159 2.87016e-15 -1.04993e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+      <material name="roller_stp_54_material">
+        <color rgba="0.25098 0.25098 0.25098 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.11022e-16 0.0400685 -1.11022e-16" rpy="3.14159 2.87016e-15 -1.04993e-17"/>
+      <geometry>
+        <mesh filename="package://AMR_SLAM/URDF/assets/roller_stp.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from wheelcoupling_3 to roller_stp_54 -->
+  <joint name="roller3.18_hub3" type="revolute">
+    <origin xyz="-0.0384014 -0.0095055 -0.0145" rpy="-1.81345 1.5708 0"/>
+    <parent link="wheelcoupling_3"/>
+    <child link="roller_stp_54"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+
+
+  <!-- Joint from sts3215_03a_v1_3 to wheelcoupling_3 -->
+  <joint name="coupling3_servo3" type="revolute">
+    <origin xyz="-0.0043 -0.0124 -0.00095" rpy="3.14159 -1.5708 0"/>
+    <parent link="sts3215_03a_v1_3"/>
+    <child link="wheelcoupling_3"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
+  </joint>
+
+
+  <!-- Joint from chassisass to sts3215_03a_v1_3 -->
+  <joint name="servo3_chassis" type="fixed">
+    <origin xyz="0.297908 0.0513592 0.246974" rpy="1.5596 -0.0246572 -3.10634"/>
+    <parent link="chassisass"/>
+    <child link="sts3215_03a_v1_3"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+
+  
+<!-- Planar move plugin (not available for Gazebo 8.9)-->
+  <!-- <gazebo>
+  <plugin name="planar_move" filename="libgazebo_ros_planar_move.so">
+    <ros>
+      <namespace>/</namespace>
+      <argument>--ros-args -r __ns:=/ -p use_sim_time:=true</argument
+    </ros>
+    <body_name>base_link</body_name>
+    <topic_name>cmd_vel</topic_name>
+    <frame_name>base_link</frame_name>
+  </plugin>
+</gazebo> -->
+
+  <!-- Joint state publisher plugin (No fixed joint as they are in tf_static)-->
+  <gazebo>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+      <topic>joint_states</topic>     
+      <joint_name>coupling1_servo1</joint_name>    
+      <joint_name>coupling2_servo2</joint_name>   
+      <joint_name>coupling3_servo3</joint_name>
+
+      <!-- Hub 1 Rollers -->
+      <joint_name>roller1.1_hub1</joint_name>
+      <joint_name>roller1.2_hub1</joint_name>
+      <joint_name>roller1.3_hub1</joint_name>
+      <joint_name>roller1.4_hub1</joint_name>
+      <joint_name>roller1.5_hub1</joint_name>
+      <joint_name>roller1.6_hub1</joint_name>
+      <joint_name>roller1.7_hub1</joint_name>
+      <joint_name>roller1.8_hub1</joint_name>
+      <joint_name>roller1.9_hub1</joint_name>
+      <joint_name>roller1.10_hub1</joint_name>
+      <joint_name>roller1.11_hub1</joint_name>
+      <joint_name>roller1.12_hub1</joint_name>
+      <joint_name>roller1.13_hub1</joint_name>
+      <joint_name>roller1.14_hub1</joint_name>
+      <joint_name>roller1.15_hub1</joint_name>
+      <joint_name>roller1.16_hub1</joint_name>
+      <joint_name>roller1.17_hub1</joint_name>
+      <joint_name>roller1.18_hub1</joint_name>
+
+      <!-- Hub 2 Rollers -->
+      <joint_name>roller2.1_hub2</joint_name>
+      <joint_name>roller2.2_hub2</joint_name>
+      <joint_name>roller2.3_hub2</joint_name>
+      <joint_name>roller2.4_hub2</joint_name>
+      <joint_name>roller2.5_hub2</joint_name>
+      <joint_name>roller2.6_hub2</joint_name>
+      <joint_name>roller2.7_hub2</joint_name>
+      <joint_name>roller2.8_hub2</joint_name>
+      <joint_name>roller2.9_hub2</joint_name>
+      <joint_name>roller2.10_hub2</joint_name>
+      <joint_name>roller2.11_hub2</joint_name>
+      <joint_name>roller2.12_hub2</joint_name>
+      <joint_name>roller2.13_hub2</joint_name>
+      <joint_name>roller2.14_hub2</joint_name>
+      <joint_name>roller2.15_hub2</joint_name>
+      <joint_name>roller2.16_hub2</joint_name>
+      <joint_name>roller2.17_hub2</joint_name>
+      <joint_name>roller2.18_hub2</joint_name>
+
+      <!-- Hub 3 Rollers -->
+      <joint_name>roller3.1_hub3</joint_name>
+      <joint_name>roller3.2_hub3</joint_name>
+      <joint_name>roller3.3_hub3</joint_name>
+      <joint_name>roller3.4_hub3</joint_name>
+      <joint_name>roller3.5_hub3</joint_name>
+      <joint_name>roller3.6_hub3</joint_name>
+      <joint_name>roller3.7_hub3</joint_name>
+      <joint_name>roller3.8_hub3</joint_name>
+      <joint_name>roller3.9_hub3</joint_name>
+      <joint_name>roller3.10_hub3</joint_name>
+      <joint_name>roller3.11_hub3</joint_name>
+      <joint_name>roller3.12_hub3</joint_name>
+      <joint_name>roller3.13_hub3</joint_name>
+      <joint_name>roller3.14_hub3</joint_name>
+      <joint_name>roller3.15_hub3</joint_name>
+      <joint_name>roller3.16_hub3</joint_name>
+      <joint_name>roller3.17_hub3</joint_name>
+      <joint_name>roller3.18_hub3</joint_name>    
+    </plugin>
+  </gazebo>
+
+  <!-- Robot control -->
+  <gazebo>
+    <plugin filename="gz-sim8-joint-controller-system" name="gz::sim::systems::JointController">
+      <joint_name>coupling1_servo1</joint_name>
+      <topic>coupling1_servo1</topic>
+    </plugin>
+
+    <plugin filename="gz-sim8-joint-controller-system" name="gz::sim::systems::JointController">
+      <joint_name>coupling2_servo2</joint_name>
+      <topic>coupling2_servo2</topic>
+    </plugin>
+
+    <plugin filename="gz-sim8-joint-controller-system" name="gz::sim::systems::JointController">
+      <joint_name>coupling3_servo3</joint_name>
+      <topic>coupling3_servo3</topic>
+    </plugin>
+  </gazebo>
+
+  <!-- Sensor -->
+  <gazebo>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+  </gazebo>
+
+  <gazebo reference="lidar_link">
+    <sensor name='lidar' type='gpu_lidar'>
+      <pose relative_to='lidar_link'>0 0 0 0 0 0</pose>
+      <topic>lidar</topic>
+      <update_rate>10</update_rate>
+      <ray>
+          <scan>
+              <horizontal>
+                  <samples>100</samples>
+                  <resolution>1</resolution>
+                  <min_angle>-0.78539816339</min_angle>
+                  <max_angle>0.78539816339</max_angle>
+              </horizontal>
+              <vertical>
+                  <samples>1</samples>
+                  <resolution>0.01</resolution>
+                  <min_angle>0</min_angle>
+                  <max_angle>0</max_angle>
+              </vertical>
+          </scan>
+          <range>
+              <min>0.1</min>
+              <max>5.0</max>
+              <resolution>0.01</resolution>
+          </range>
+      </ray>
+      <always_on>1</always_on>
+      <visualize>true</visualize>
+    </sensor>
+  </gazebo>
+
+  <gazebo reference="camera_link">
+    <sensor name="camera" type="camera">
+      <camera>
+        <horizontal_fov>1.047</horizontal_fov>
+        <image>
+          <width>320</width>
+          <height>240</height>
+        </image>
+        <clip>
+          <near>0.1</near>
+          <far>100</far>
+        </clip>
+      </camera>
+      <always_on>1</always_on>
+      <update_rate>30</update_rate>
+      <visualize>true</visualize>
+      <topic>camera</topic>
+    </sensor>
+  </gazebo>
+
+
+  <!--Ground truth odometry-->
+  <gazebo>
+    <plugin
+      filename="gz-sim-odometry-publisher-system" name="gz::sim::systems::OdometryPublisher">
+    </plugin>
+  </gazebo>
+
+<!--  <gazebo>
+    <plugin
+      filename="gz-sim-pose-publisher-system" name="gz::sim::systems::PosePublisher">
+      <publish_link_pose>true</publish_link_pose>
+      <publish_collision_pose>false</publish_collision_pose>
+      <publish_visual_pose>false</publish_visual_pose>
+      <publish_nested_model_pose>false</publish_nested_model_pose>
+    </plugin>
+  </gazebo> -->
+
+</robot>
