@@ -2213,7 +2213,7 @@
     <parent link="chassisass"/>
     <child link="sts3215_03a_v1_3"/>
     <axis xyz="0 0 1"/>
-    <limit effort="10" velocity="10"/>
+    <limit effort="10" velocity="10" lower="-1e15" upper="1e15"/>
   </joint>
 
   
@@ -2222,7 +2222,7 @@
   <plugin name="planar_move" filename="libgazebo_ros_planar_move.so">
     <ros>
       <namespace>/</namespace>
-      <argument>--ros-args -r __ns:=/ -p use_sim_time:=true</argument
+      <argument>ros-args -r __ns:=/ -p use_sim_time:=true</argument
     </ros>
     <body_name>base_link</body_name>
     <topic_name>cmd_vel</topic_name>
